@@ -46,3 +46,5 @@ python3 verify.py --legacy ../beatoraja-0.8.8.jar --modern ../beatoraja-0.8.9.ja
 - [实现说明与接入约定](docs/implementation.md)
 
 本仓库未包含部署配置、登录实现、线上排名、其他联机协议、宿主二进制、谱面或用户数据。
+
+Built with OpenAI Codex.
